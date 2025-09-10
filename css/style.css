@@ -129,6 +129,26 @@ h1,h2,h3,h4,h5,h6,p{
     font-size: 24px;
     font-weight: 800;
     line-height: 29px;
+    position: relative;
+}
+.plus{
+    position: absolute;
+    font-size: 24px;
+    font-weight: 800;
+    color: #FD6F00;
+    left: 132px;
+    top: 584px;
+}
+.twenty{
+    position: relative;
+}
+.pLus{
+    position: absolute;
+    font-size: 24px;
+    font-weight: 800;
+    color: #FD6F00;
+    left: 45px;
+    top: 7px;
 }
 .achieveItem p{
     color: #DFDFDF;
@@ -139,6 +159,15 @@ h1,h2,h3,h4,h5,h6,p{
 }
 .noBorder{
     border-right: none;
+    position: relative;
+}
+.plUs{
+    position: absolute;
+    font-size: 24px;
+    font-weight: 800;
+    color: #FD6F00;
+    left: 45px;
+    top: 7px;
 }
 .abc{
     background: #1c1b1b;
